@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Deep Stack Weekly Briefing</title>
+    <link>https://deepstack.bsormagec.com</link>
+    <description>The week in AI tools, local models, and the honest cost of building with them. A weekly briefing from Deep Stack by Burak, every Monday morning.</description>
+    <language>en</language>
+    <copyright>Deep Stack by Burak</copyright>
+    <itunes:author>Deep Stack by Burak</itunes:author>
+    <itunes:owner>
+      <itunes:name>Deep Stack by Burak</itunes:name>
+      <itunes:email>sormagecburak+deepstack@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://deepstack.bsormagec.com/podcast/cover.jpg"/>
+    <image>
+      <url>https://deepstack.bsormagec.com/podcast/cover.jpg</url>
+      <title>Deep Stack Weekly Briefing</title>
+      <link>https://deepstack.bsormagec.com</link>
+    </image>
+    <item>
+      <title>S1 E3: The Week the Gate Moved</title>
+      <description>The exploit was not the stealer. It was the ranking. This week on Deep Stack: models kept getting cheaper, smaller, and easier to download — and every time, the gate moved somewhere else.
+
+In this episode:
+- Five thousand malicious agent skills and a leaderboard that was the malware
+- Same price list, different denominator: Anthropic's always-on meter and the cheap model that talks too much
+- Free weights, expensive server room: a 95B model that never fully arrives, 780 gigabytes of open, and 4.8 gigabytes gated by a license
+- Five dollars in, fifteen dollars of credit out: the cooperative that owns its own meter
+
+Full stories and sources: https://deepstack.bsormagec.com</description>
+      <enclosure url="https://muse.ai/podcasts/media/1322773930921735/f7030cae-b8fa-4e4f-8461-155927a8b972/ep-8bb3ab9d-1f57-4887-ad86-20b59bc3c934.mp3" length="9699812" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1322773930921735/f7030cae-b8fa-4e4f-8461-155927a8b972/ep-8bb3ab9d-1f57-4887-ad86-20b59bc3c934.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <itunes:duration>00:10:04</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://deepstack.bsormagec.com/podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>S1 E2: The Week the Denominator Moved</title>
+      <description>The same work at two prices, twenty-eight times apart, and neither one is quite real. This week on Deep Stack: every headline number improved, and the denominator underneath it stayed exactly where it was.
+
+In this episode:
+- A hometown rebuilt in 3D for under a hundred dollars — and the two-thousand-seven-hundred-ninety-one-dollar counterfactual
+- Twenty-six times faster, two point seven hours a week: speed meets its allowance
+- A shower with a utilization rate, forty megabytes that is really a hundred and thirty, and ninety-five billion parameters with seven awake
+- The fake score with the real invoice: what benchmark traces actually show
+
+Full stories and sources: https://deepstack.bsormagec.com</description>
+      <enclosure url="https://muse.ai/podcasts/media/1322773930921735/f7030cae-b8fa-4e4f-8461-155927a8b972/ep-94abaf73-2565-41bf-9d7c-3350a8578c46.mp3" length="9084260" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1322773930921735/f7030cae-b8fa-4e4f-8461-155927a8b972/ep-94abaf73-2565-41bf-9d7c-3350a8578c46.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <itunes:duration>00:09:26</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://deepstack.bsormagec.com/podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>S1 E1: The Week the Meter Asked for Permission</title>
+      <description>Clearances for math, a registry for model downloads, and a safeguard that blocks almost nobody — except the people it matters to. This week on Deep Stack: who gets to use the machine, and on whose say-so.
+
+In this episode:
+- The NSA weighs security clearances for AI cryptography research, and the pauses are already real
+- Adobe cloned in weeks: why the moat turned out to be trust, not code
+- A free local model that costs thirty extra minutes, and what a quadrillion tokens say about who pays now
+- Weights training on weights, an issue tracker whispering to your agent, and the open harness that built its own meter
+
+Full stories and sources: https://deepstack.bsormagec.com</description>
+      <enclosure url="https://muse.ai/podcasts/media/1322773930921735/f7030cae-b8fa-4e4f-8461-155927a8b972/ep-8f45d540-d521-4a3c-9ab6-ab57c59c17aa.mp3" length="9727460" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1322773930921735/f7030cae-b8fa-4e4f-8461-155927a8b972/ep-8f45d540-d521-4a3c-9ab6-ab57c59c17aa.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <itunes:duration>00:10:06</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://deepstack.bsormagec.com/podcast/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
